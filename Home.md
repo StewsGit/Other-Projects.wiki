@@ -2,6 +2,6 @@
 
 Here you can find different articles about the files posted in this repository.
 
-* TV_Remote - [https://github.com/StewsGit/Raspberry-PI/wiki/Auto-Switch-HDMI-Analog-output-RPi4](https://github.com/StewsGit/Raspberry-PI/wiki/Auto-Switch-HDMI-Analog-output-RPi4)
+* TV_Remote.ino - [https://github.com/StewsGit/Other-Projects/blob/main/TV_Remote.ino](https://github.com/StewsGit/Other-Projects/blob/main/TV_Remote.ino)
 
-* UsbToKodi.sh - [https://github.com/StewsGit/Raspberry-PI/wiki/Transfer-files-from-USB-to-internal-storage-via-Command-Shell](https://github.com/StewsGit/Raspberry-PI/wiki/Transfer-files-from-USB-to-internal-storage-via-Command-Shell)
+* Other Files - The other files are the main files of the Xamarin Forms Project I made in Visual Studio. It make the UI of a TV Remote for Samsung on Android.
